@@ -75,6 +75,11 @@ body {
 #reservation {
   max-width: 200px;
 }
+
+.is-hidden {
+  display: none;
+}
+
 /* エラーメッセージ用 */
 .error-text {
   color: #de3f2e;
